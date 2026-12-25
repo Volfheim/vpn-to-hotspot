@@ -1,0 +1,7 @@
+id=vpn-to-hotspot
+name=VPN To Hotspot
+version=1.5
+versionCode=6
+author=Volfheim
+description=Share supported Android TUN VPNs over hotspot, including per-app VPN setups. Automatic VPN detection, IPv4 NAT and DNS forwarding. IPv6 blocked by default.
+updateJson=https://raw.githubusercontent.com/Volfheim/vpn-to-hotspot/main/update.json
